@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Nima Rajabi 👋</h1>
-<h3 align="center">Front-End Developer · React · TypeScript · Next.js · Lab & healthcare software</h3>
+<h3 align="center">Front-End Developer · React · TypeScript · Next.js</h3>
 
 <p align="center">
   <a href="https://itsnimadrs.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
@@ -8,7 +8,6 @@
 </p>
 
 ### About me
-- 🧪 I support **Laboratory Information Systems (LIS)**, so I know how lab and healthcare software is really used (SQL reporting, troubleshooting, Delphi modules).
 - ⚛️ I build clean, fast interfaces with **React, Next.js and TypeScript**, wired to **C#/.NET** APIs.
 - 🎓 M.Sc. Software Engineering (in progress) · English C1 · Tehran, Iran
 - 💼 **Open to remote front-end work and freelance projects.**
